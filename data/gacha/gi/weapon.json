@@ -1,5 +1,39 @@
 [
   {
+    "version": "7.3.2",
+    "start": "2027-01-05 18:00:00",
+    "end": "2027-01-26 14:59:00",
+    "items": [
+      {
+        "name": "尘光七谕",
+        "itemType": "Weapon",
+        "rankType": 5
+      },
+      {
+        "name": "狼的武功歌",
+        "itemType": "Weapon",
+        "rankType": 5
+      }
+    ]
+  },
+  {
+    "version": "7.3.1",
+    "start": "2026-12-16 06:00:00",
+    "end": "2027-01-05 17:59:00",
+    "items": [
+      {
+        "name": "银昼（页面不存在）",
+        "itemType": "Weapon",
+        "rankType": 5
+      },
+      {
+        "name": "春潮（页面不存在）",
+        "itemType": "Weapon",
+        "rankType": 5
+      }
+    ]
+  },
+  {
     "version": "7.2.2",
     "start": "2026-11-24 18:00:00",
     "end": "2026-12-15 14:59:00",
