@@ -1,5 +1,99 @@
 [
   {
+    "version": "4.8.2",
+    "start": "2027-01-13 12:00:00",
+    "end": "2027-02-01 03:59:00",
+    "items": [
+      {
+        "name": "砂金•戏浪",
+        "itemType": "Character",
+        "rankType": 5
+      },
+      {
+        "name": "文件:耀嘉音.png",
+        "itemType": "Character",
+        "rankType": 5
+      },
+      {
+        "name": "耀嘉音",
+        "itemType": "Character",
+        "rankType": 5
+      },
+      {
+        "name": "文件:艾莲.png",
+        "itemType": "Character",
+        "rankType": 5
+      },
+      {
+        "name": "艾莲",
+        "itemType": "Character",
+        "rankType": 5
+      },
+      {
+        "name": "娜塔莎",
+        "itemType": "Character",
+        "rankType": 4
+      },
+      {
+        "name": "佩拉",
+        "itemType": "Character",
+        "rankType": 4
+      },
+      {
+        "name": "寒鸦",
+        "itemType": "Character",
+        "rankType": 4
+      }
+    ]
+  },
+  {
+    "version": "4.8.1",
+    "start": "2026-12-23 10:00:00",
+    "end": "2027-01-13 11:59:00",
+    "items": [
+      {
+        "name": "知更鸟•晴歌",
+        "itemType": "Character",
+        "rankType": 5
+      },
+      {
+        "name": "文件:耀嘉音.png",
+        "itemType": "Character",
+        "rankType": 5
+      },
+      {
+        "name": "耀嘉音",
+        "itemType": "Character",
+        "rankType": 5
+      },
+      {
+        "name": "文件:艾莲.png",
+        "itemType": "Character",
+        "rankType": 5
+      },
+      {
+        "name": "艾莲",
+        "itemType": "Character",
+        "rankType": 5
+      },
+      {
+        "name": "娜塔莎",
+        "itemType": "Character",
+        "rankType": 4
+      },
+      {
+        "name": "佩拉",
+        "itemType": "Character",
+        "rankType": 4
+      },
+      {
+        "name": "寒鸦",
+        "itemType": "Character",
+        "rankType": 4
+      }
+    ]
+  },
+  {
     "version": "4.7.2",
     "start": "2026-12-02 12:00:00",
     "end": "2026-12-22 15:00:00",
