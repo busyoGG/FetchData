@@ -30,6 +30,31 @@
         "name": "春潮",
         "itemType": "Weapon",
         "rankType": 5
+      },
+      {
+        "name": "匣里龙吟",
+        "itemType": "Weapon",
+        "rankType": 4
+      },
+      {
+        "name": "雨裁",
+        "itemType": "Weapon",
+        "rankType": 4
+      },
+      {
+        "name": "西风长枪",
+        "itemType": "Weapon",
+        "rankType": 4
+      },
+      {
+        "name": "祭礼残章",
+        "itemType": "Weapon",
+        "rankType": 4
+      },
+      {
+        "name": "柔风游弦",
+        "itemType": "Weapon",
+        "rankType": 4
       }
     ]
   },

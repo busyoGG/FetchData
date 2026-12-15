@@ -30,6 +30,21 @@
         "name": "达妮卡",
         "itemType": "Character",
         "rankType": 5
+      },
+      {
+        "name": "砂糖",
+        "itemType": "Character",
+        "rankType": 4
+      },
+      {
+        "name": "莱依拉",
+        "itemType": "Character",
+        "rankType": 4
+      },
+      {
+        "name": "阿罗夏",
+        "itemType": "Character",
+        "rankType": 4
       }
     ]
   },
